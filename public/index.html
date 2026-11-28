@@ -29,7 +29,13 @@
         <span class="tag">Responsive Design</span>
         <span class="tag">SEO</span>
         <span class="tag">HTML5 / CSS3</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Node.js</span>
       </div>
+      <p class="jump">
+        <a href="#development">Development</a> &nbsp;·&nbsp;
+        <a href="#design">Web design</a>
+      </p>
     </header>
 
     <!-- STATS -->
@@ -48,50 +54,77 @@
       </div>
     </div>
 
-    <!-- FILTER BAR -->
-    <div class="filter-bar">
-      <span>Filter:</span>
-      <button class="filter-btn active" data-cat="all">
-        All <span class="count-badge" id="cnt-all"></span>
-      </button>
-      <button class="filter-btn" data-cat="corporate">
-        Corporate <span class="count-badge" id="cnt-corporate"></span>
-      </button>
-      <button class="filter-btn" data-cat="services">
-        Services <span class="count-badge" id="cnt-services"></span>
-      </button>
-      <button class="filter-btn" data-cat="property">
-        Property <span class="count-badge" id="cnt-property"></span>
-      </button>
-      <button class="filter-btn" data-cat="community">
-        Community <span class="count-badge" id="cnt-community"></span>
-      </button>
-    </div>
+    <!-- DEVELOPMENT -->
+    <section class="dev" id="development">
+      <div class="dev-wrap">
+        <h2>Development</h2>
+        <p class="section-intro">
+          A custom WordPress/WooCommerce plugin, plus JavaScript projects
+          covering DOM manipulation, modular code, bundling and working with
+          APIs. Source code and live demos are linked where public.
+        </p>
+        <div class="dev-grid" id="devGrid"></div>
+      </div>
+    </section>
 
-    <!-- GRID -->
-    <div class="grid-wrap">
-      <div class="project-grid" id="grid"></div>
-      <div class="no-results" id="noResults">No projects in this category.</div>
-    </div>
+    <!-- WEB DESIGN HEADING -->
+    <section class="design">
+      <div class="design-head" id="design">
+        <h2>Web design</h2>
+        <p class="section-intro">
+          WordPress sites built for clients. Click a project to enlarge it.
+        </p>
+      </div>
 
-    <!-- MODAL -->
-    <div class="modal-overlay" id="modal" onclick="closeModal(event)">
-      <div class="modal-box">
-        <div class="modal-img-wrap">
-          <img class="modal-img" id="modalImg" src="" alt="" />
-          <button
-            class="modal-close"
-            onclick="document.getElementById('modal').classList.remove('open')"
-          >
-            ✕
-          </button>
-        </div>
-        <div class="modal-info">
-          <div class="modal-title" id="modalTitle"></div>
-          <div class="modal-url" id="modalUrl"></div>
+      <!-- FILTER BAR -->
+      <div class="filter-bar">
+        <span>Filter:</span>
+        <button class="filter-btn active" data-cat="all">
+          All <span class="count-badge" id="cnt-all"></span>
+        </button>
+        <button class="filter-btn" data-cat="corporate">
+          Corporate <span class="count-badge" id="cnt-corporate"></span>
+        </button>
+        <button class="filter-btn" data-cat="services">
+          Services <span class="count-badge" id="cnt-services"></span>
+        </button>
+        <button class="filter-btn" data-cat="property">
+          Property <span class="count-badge" id="cnt-property"></span>
+        </button>
+        <button class="filter-btn" data-cat="community">
+          Community <span class="count-badge" id="cnt-community"></span>
+        </button>
+      </div>
+
+      <!-- GRID -->
+      <div class="grid-wrap">
+        <div class="project-grid" id="grid"></div>
+        <div class="no-results" id="noResults">
+          No projects in this category.
         </div>
       </div>
-    </div>
+
+      <!-- MODAL -->
+      <div class="modal-overlay" id="modal">
+        <div class="modal-box">
+          <div class="modal-img-wrap">
+            <img class="modal-img" id="modalImg" src="" alt="" />
+            <button
+              class="modal-close"
+              onclick="
+                document.getElementById('modal').classList.remove('open')
+              "
+            >
+              ✕
+            </button>
+          </div>
+          <div class="modal-info">
+            <div class="modal-title" id="modalTitle"></div>
+            <div class="modal-url" id="modalUrl"></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- FOOTER -->
     <footer>
@@ -108,6 +141,6 @@
       </p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="bundle.js"></script>
   </body>
 </html>
