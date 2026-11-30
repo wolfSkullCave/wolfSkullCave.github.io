@@ -9,128 +9,135 @@
   <body>
     <!-- HEADER -->
     <header>
-      <h1>Kyle Dirks</h1>
-      <p class="subtitle">WordPress Web Designer &amp; Developer</p>
-      <p class="meta">
-        Cape Town, South Africa &nbsp;·&nbsp;
-        <a href="mailto:kyle.entity410@passinbox.com"
-          >kyle.entity410@passinbox.com</a
-        >
-        &nbsp;·&nbsp;
-        <a href="https://github.com/wolfSkullCave" target="_blank"
-          >github.com/wolfSkullCave</a
-        >
-      </p>
-      <div class="tags">
-        <span class="tag">WordPress</span>
-        <span class="tag">Divi &amp; Elementor</span>
-        <span class="tag">WooCommerce</span>
-        <span class="tag">Figma</span>
-        <span class="tag">Responsive Design</span>
-        <span class="tag">SEO</span>
-        <span class="tag">HTML5 / CSS3</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">Node.js</span>
+      <div class="header-inner">
+        <h1>Kyle Dirks</h1>
+        <p class="subtitle">WordPress Web Designer &amp; Developer</p>
+        <p class="meta">
+          Cape Town, South Africa &nbsp;·&nbsp;
+          <a href="mailto:kyle.entity410@passinbox.com"
+            >kyle.entity410@passinbox.com</a
+          >
+          &nbsp;·&nbsp;
+          <a href="https://github.com/wolfSkullCave" target="_blank" rel="noopener"
+            >github.com/wolfSkullCave</a
+          >
+        </p>
+        <div class="tags">
+          <span class="tag">WordPress</span>
+          <span class="tag">Divi &amp; Elementor</span>
+          <span class="tag">WooCommerce</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Responsive Design</span>
+          <span class="tag">SEO</span>
+          <span class="tag">HTML5 / CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Node.js</span>
+        </div>
+        <nav class="jump" aria-label="Section links">
+          <a href="#development">Development</a> &nbsp;·&nbsp;
+          <a href="#design">Web design</a>
+        </nav>
       </div>
-      <p class="jump">
-        <a href="#development">Development</a> &nbsp;·&nbsp;
-        <a href="#design">Web design</a>
-      </p>
     </header>
 
-    <!-- STATS -->
-    <div class="stats">
-      <div class="stat">
-        <div class="stat-n">45+</div>
-        <div class="stat-l">Projects</div>
-      </div>
-      <div class="stat">
-        <div class="stat-n">5+</div>
-        <div class="stat-l">Years Experience</div>
-      </div>
-      <div class="stat">
-        <div class="stat-n">3</div>
-        <div class="stat-l">Agencies</div>
-      </div>
-    </div>
-
-    <!-- DEVELOPMENT -->
-    <section class="dev" id="development">
-      <div class="dev-wrap">
-        <h2>Development</h2>
-        <p class="section-intro">
-          A custom WordPress/WooCommerce plugin, plus JavaScript projects
-          covering DOM manipulation, modular code, bundling and working with
-          APIs. Source code and live demos are linked where public.
-        </p>
-        <div class="dev-grid" id="devGrid"></div>
-      </div>
-    </section>
-
-    <!-- WEB DESIGN HEADING -->
-    <section class="design">
-      <div class="design-head" id="design">
-        <h2>Web design</h2>
-        <p class="section-intro">
-          WordPress sites built for clients. Click a project to enlarge it.
-        </p>
-      </div>
-
-      <!-- FILTER BAR -->
-      <div class="filter-bar">
-        <span>Filter:</span>
-        <button class="filter-btn active" data-cat="all">
-          All <span class="count-badge" id="cnt-all"></span>
-        </button>
-        <button class="filter-btn" data-cat="corporate">
-          Corporate <span class="count-badge" id="cnt-corporate"></span>
-        </button>
-        <button class="filter-btn" data-cat="services">
-          Services <span class="count-badge" id="cnt-services"></span>
-        </button>
-        <button class="filter-btn" data-cat="property">
-          Property <span class="count-badge" id="cnt-property"></span>
-        </button>
-        <button class="filter-btn" data-cat="community">
-          Community <span class="count-badge" id="cnt-community"></span>
-        </button>
-      </div>
-
-      <!-- GRID -->
-      <div class="grid-wrap">
-        <div class="project-grid" id="grid"></div>
-        <div class="no-results" id="noResults">
-          No projects in this category.
+    <main>
+      <!-- STATS -->
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-n">45+</div>
+          <div class="stat-l">Projects</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">5+</div>
+          <div class="stat-l">Years Experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">3</div>
+          <div class="stat-l">Agencies</div>
         </div>
       </div>
 
-      <!-- MODAL -->
-      <div class="modal-overlay" id="modal">
-        <div class="modal-box">
-          <div class="modal-img-wrap">
-            <img class="modal-img" id="modalImg" src="" alt="" />
-            <button
-              class="modal-close"
-              onclick="
-                document.getElementById('modal').classList.remove('open')
-              "
-            >
-              ✕
+      <!-- DEVELOPMENT -->
+      <section class="dev" id="development">
+        <div class="dev-wrap">
+          <h2>Development</h2>
+          <p class="section-intro">
+            A custom WordPress/WooCommerce plugin, plus JavaScript projects
+            covering DOM manipulation, modular code, bundling and working with
+            APIs. Source code and live demos are linked where public.
+          </p>
+          <div class="dev-grid" id="devGrid"></div>
+        </div>
+      </section>
+
+      <!-- WEB DESIGN HEADING -->
+      <section class="design">
+        <div class="design-head" id="design">
+          <h2>Web design</h2>
+          <p class="section-intro">
+            WordPress sites built for clients. Click a project to enlarge it.
+          </p>
+        </div>
+
+        <!-- FILTER BAR -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <div class="filter-bar-inner">
+            <span>Filter:</span>
+            <button type="button" class="filter-btn active" data-cat="all">
+              All <span class="count-badge" id="cnt-all"></span>
+            </button>
+            <button type="button" class="filter-btn" data-cat="corporate">
+              Corporate <span class="count-badge" id="cnt-corporate"></span>
+            </button>
+            <button type="button" class="filter-btn" data-cat="services">
+              Services <span class="count-badge" id="cnt-services"></span>
+            </button>
+            <button type="button" class="filter-btn" data-cat="property">
+              Property <span class="count-badge" id="cnt-property"></span>
+            </button>
+            <button type="button" class="filter-btn" data-cat="community">
+              Community <span class="count-badge" id="cnt-community"></span>
             </button>
           </div>
-          <div class="modal-info">
-            <div class="modal-title" id="modalTitle"></div>
-            <div class="modal-url" id="modalUrl"></div>
+        </div>
+
+        <!-- GRID -->
+        <div class="grid-wrap">
+          <div class="project-grid" id="grid"></div>
+          <div class="no-results" id="noResults" role="status" aria-live="polite">
+            No projects in this category.
           </div>
         </div>
-      </div>
-    </section>
+
+        <!-- MODAL -->
+        <div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+          <div class="modal-box">
+            <div class="modal-img-wrap">
+              <img class="modal-img" id="modalImg" src="" alt="" />
+              <button
+                type="button"
+                class="modal-close"
+                aria-label="Close preview"
+                onclick="
+                  document.getElementById('modal').classList.remove('open')
+                "
+              >
+                ✕
+              </button>
+            </div>
+            <div class="modal-info">
+              <div class="modal-title" id="modalTitle"></div>
+              <div class="modal-url" id="modalUrl"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <!-- FOOTER -->
     <footer>
       <p>
-        <strong style="color: #fff">Kyle Dirks</strong> — WordPress Web Designer
-        &amp; Developer
+        <strong>Kyle Dirks</strong> — WordPress Web Designer &amp; Developer
       </p>
       <p>
         Cape Town, South Africa &nbsp;·&nbsp;

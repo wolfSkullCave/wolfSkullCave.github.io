@@ -22,29 +22,37 @@ const DEV_PROJECTS = [
       "WP-Cron",
       "Webhooks",
     ],
-    images: [], // add paths like "img/zoho-settings.png" once uploaded
+    note: "Contract Work",
+    images: [
+      "img/zoho-inventory-plugin-1.png",
+      "img/zoho-inventory-plugin-2.png",
+    ], // add paths like "img/zoho-settings.png" once uploaded
   },
-  {
-    name: "Etch-A-Sketch",
-    desc: "A browser-based drawing grid inspired by the classic toy. Built to practise DOM manipulation, event handling and dynamic styling.",
-    stack: ["JavaScript", "HTML", "CSS"],
-    note: "The Odin Project",
-    source: "https://github.com/wolfSkullCave/etch-a-sketch",
-    live: "https://wolfskullcave.github.io/etch-a-sketch/",
-  },
+
   {
     name: "Tic-Tac-Toe",
     desc: "Starts as a console game and grows into a fully interactive DOM version, using factory functions and modular design.",
     stack: ["JavaScript", "Node.js", "HTML", "CSS"],
+    note: "The Odin Project",
     source: "https://github.com/wolfSkullCave/tic-tac-toe-js",
     live: "https://wolfskullcave.github.io/tic-tac-toe-js/",
+    images: ["img/tic-tac-toe-2.png"],
   },
   {
     name: "Weather App",
     desc: "Shows current weather and forecasts for locations worldwide, using data from the OpenWeatherMap API.",
-    stack: ["JavaScript", "Node.js", "Express", "OpenWeatherMap API", "HTML", "CSS"],
+    stack: [
+      "JavaScript",
+      "Node.js",
+      "Express",
+      "OpenWeatherMap API",
+      "HTML",
+      "CSS",
+    ],
+    note: "The Odin Project",
     source: "https://github.com/wolfSkullCave/Weather",
     live: "https://wolfskullcave.github.io/Weather/",
+    images: ["img/weather.png"],
   },
   {
     name: "Todo List",
@@ -53,6 +61,7 @@ const DEV_PROJECTS = [
     note: "The Odin Project",
     source: "https://github.com/wolfSkullCave/todo-list",
     live: "https://wolfskullcave.github.io/todo-list/",
+    images: ["img/todo-list-2.png"],
   },
 ];
 
